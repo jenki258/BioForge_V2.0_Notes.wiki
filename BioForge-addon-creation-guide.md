@@ -86,7 +86,7 @@ CrystalMedicine/
       └─ recipes/
 ```
 
-For Minecraft 1.20.1, a minimal `pack.mcmeta` is:
+For Minecraft 1.20.1 | 1.21.1, a minimal `pack.mcmeta` is:
 
 ```json
 {
@@ -524,9 +524,9 @@ Core pathogen/transmission/symptom reload is atomic. If one of those definitions
 
 ## 13. Create the Forge addon project
 
-Use a normal Forge 1.20.1 MDK project with Java 17 and Forge 47.4.10. Place the current BioForge development or release JAR in your addon's `libs/` directory.
+Use a normal Forge 1.20.1 | NeoForge 1.21.1 MDK project with Java 17 and Forge 47.4.10 | NeoForge 21.1.248. Place the current BioForge development or release JAR in your addon's `libs/` directory.
 
-Example dependency in `build.gradle`:
+Example dependency in `build.gradle` for Forge 1.20.1:
 
 ```groovy
 dependencies {
