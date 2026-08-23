@@ -6,8 +6,8 @@
 
 | Component | Supported target |
 |---|---|
-| Minecraft | 1.20.1 |
-| Mod loader | Forge 47.4.10 |
+| Minecraft | 1.20.1 | 1.21.1 |
+| Mod loader | Forge 47.4.10 | NeoForge 21.1.248|
 | Java | 17 |
 | BioForge addon API | 3 |
 | Sides | Client and dedicated server |
