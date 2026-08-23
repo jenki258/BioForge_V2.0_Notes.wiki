@@ -89,5 +89,3 @@ This page is the maintained navigation map for the BioForge wiki. Individual ite
 
 - [[Compatibility and Requirements]]
 - [[Localization and Translation]]
-- [[GitHub Wiki Publishing]]
-
