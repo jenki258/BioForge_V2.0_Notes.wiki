@@ -16,10 +16,7 @@ The recommended approach is hybrid: implement only genuinely new behavior in Jav
 
 This document targets:
 
-- Minecraft 1.20.1;
-- Forge 47.4.10;
-- Java 17;
-- BioForge 2.0 test builds;
+- BioForge 2.0+;
 - `BioForgeAddonApi.API_VERSION == 3`.
 
 BioForge is still under active test development. Check `BioForgeAddonApi.API_VERSION` when updating an addon and test against the exact BioForge build used by the pack.
