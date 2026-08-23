@@ -522,9 +522,9 @@ Core pathogen/transmission/symptom reload is atomic. If one of those definitions
 
 ## Part II: compiled Java addons
 
-## 13. Create the Forge addon project
+## 13. Create the Forge addon project (It's almost the same for NeoForge just use namespaces that correspond to the NeoForge instead of forge)
 
-Use a normal Forge 1.20.1 | NeoForge 1.21.1 MDK project with Java 17 and Forge 47.4.10 | NeoForge 21.1.248. Place the current BioForge development or release JAR in your addon's `libs/` directory.
+Use a normal Forge 1.20.1 MDK project with Java 17 and Forge 47.4.10. Place the current BioForge development or release JAR in your addon's `libs/` directory.
 
 Example dependency in `build.gradle` for Forge 1.20.1:
 
