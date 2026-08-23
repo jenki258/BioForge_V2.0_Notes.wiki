@@ -4,7 +4,7 @@
 
 > Documentation snapshot: BioForge V2.0, test build V0.54T. Gameplay values described here are defaults and may be changed by server configuration or datapacks.
 
-BioForge is a biomedical progression mod for Minecraft 1.20.1 Forge. Its central loop joins field diagnosis, blood handling, infection research, cultivation, microscopy, CRISPR programming, pharmaceutical production, vaccination, containment, and environmental cleanup. The same systems are exposed to modpack authors through JSON and to addon developers through Java APIs.
+BioForge is a biomedical progression mod for Minecraft 1.20.1 Forge | 1.21.1 NeoForge . Its central loop joins field diagnosis, blood handling, infection research, cultivation, microscopy, CRISPR programming, pharmaceutical production, vaccination, containment, and environmental cleanup. The same systems are exposed to modpack authors through JSON and to addon developers through Java APIs.
 
 ## Start here
 
