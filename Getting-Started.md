@@ -10,7 +10,7 @@ Back up an existing world before changing BioForge builds, datapacks, or addon n
 
 ## Your first objective
 
-Craft the [[Research Journal|BioForge Research Tablet]]. Once activated, it permanently records discoveries for that player and shows the recipe needed to reach locked research. Obtain a small field kit:
+Craft the [[Research Journal|Research Journal]]. Once activated, it permanently records discoveries for that player and shows the recipe needed to reach locked research. Obtain a small field kit:
 
 - [[Thermometer]] for temperature;
 - [[Stethoscope]] for heart and lung findings;
