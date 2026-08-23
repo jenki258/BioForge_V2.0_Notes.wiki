@@ -35,5 +35,4 @@
 **Project**
 
 - [[Compatibility and Requirements]]
-- [[Release Checklist]]
 
