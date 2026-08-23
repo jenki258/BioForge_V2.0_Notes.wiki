@@ -1,8 +1,8 @@
 # BioForge V2.0 Wiki
 
-#BioForge #BioForge_V2_0 #Build_V0_54T #Wiki #PlayerGuide #ModpackGuide #AddonDevelopment
+#BioForge #BioForge_V2_0 #Wiki #PlayerGuide #ModpackGuide #AddonDevelopment
 
-> Documentation snapshot: BioForge V2.0, test build V0.54T. Gameplay values described here are defaults and may be changed by server configuration or datapacks.
+> Documentation snapshot: BioForge V2.0. Gameplay values described here are defaults and may be changed by server configuration or datapacks.
 
 BioForge is a biomedical progression mod for Minecraft 1.20.1 Forge | 1.21.1 NeoForge . Its central loop joins field diagnosis, blood handling, infection research, cultivation, microscopy, CRISPR programming, pharmaceutical production, vaccination, containment, and environmental cleanup. The same systems are exposed to modpack authors through JSON and to addon developers through Java APIs.
 
@@ -42,10 +42,6 @@ BioForge is a biomedical progression mod for Minecraft 1.20.1 Forge | 1.21.1 Neo
 6. Produce a full-strain vaccine, directed treatment, resistance pill, or symptom suppressant.
 7. Test uncertain treatment quality through a vaccinated-blood assay rather than receiving perfect information for free.
 8. Protect personnel, clean contaminated rooms, and monitor entrances while the infection incubates and adapts.
-
-## Verified content snapshot
-
-The bundled V0.54T data contains 106 registered item IDs, 21 block IDs, 81 mutation definitions, six pathogen classes, 17 symptom definitions, eight transmission definitions, 21 advancements, and 35 Research Tablet data files. JEI is optional but strongly recommended; the in-game Research Tablet provides progression-aware recipes and explanations.
 
 ## Knowledge and safety
 
