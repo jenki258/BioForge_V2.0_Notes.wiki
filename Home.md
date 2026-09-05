@@ -30,6 +30,7 @@ BioForge is a biomedical progression mod for Minecraft 1.20.1 Forge | 1.21.1 Neo
 - [[Addon Developer Guide]] — supported JSON and Java extension surfaces.
 - [[BioForge addon creation guide]] — the exhaustive, copy-ready addon tutorial.
 - [[Localization and Translation]] — language-file rules and the current localization boundary.
+- [[KubeJS Recipe Support]] - KubeJS recipes guide.
 
 ## The connected gameplay loop
 
